@@ -1,0 +1,37 @@
+{
+  "name": "quinnotate",
+  "version": "0.1.0",
+  "description": "Quinnotate – Offline image annotator with YOLO export (train/valid/test)",
+  "author": "Educify",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "yaml": "^2.4.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.educify.quinnotate",
+    "productName": "Quinnotate",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!dist/**",
+      "!node_modules/.cache/**"
+    ],
+    "extraResources": [],
+    "win": {
+      "target": ["portable", "zip"],
+      "artifactName": "Quinnotate-${version}-${os}-${arch}.${ext}",
+      "icon": "build/icon.ico"
+    }
+  }
+}

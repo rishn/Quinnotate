@@ -1,0 +1,22 @@
+html, body { height: 100%; overflow: hidden; }
+body { font-family: Segoe UI, Arial, sans-serif; margin: 0; }
+#topbar { display: flex; align-items: center; gap: 8px; padding: 8px; background: #f2f2f2; border-bottom: 1px solid #ddd; height: 48px; box-sizing: border-box; }
+#brand { display: inline-flex; align-items: center; gap: 4px; }
+#logo { height: 24px; width: 24px; object-fit: contain; margin-right: 0; }
+#appTitle { font-weight: 600; margin-right: 0; color: #202124; }
+#main { display: grid; grid-template-columns: 280px 1fr; height: calc(100vh - 48px - 28px); overflow: hidden; }
+#sidebar { border-right: 1px solid #ddd; display: flex; flex-direction: column; overflow: hidden; min-height: 0; }
+#imageList { overflow-y: auto; overflow-x: hidden; flex: 1; padding: 8px; min-height: 0; }
+#labelPanel { border-top: 1px solid #ddd; padding: 8px; }
+#canvasPane { display: grid; grid-template-rows: 1fr 200px; min-height: 0; }
+#canvasWrap { position: relative; overflow: auto; background: #222; display: grid; place-items: center; }
+#img { max-width: 100%; max-height: 100%; }
+#overlay { position: absolute; top: 0; left: 0; }
+#boxPanel { overflow: auto; padding: 8px; border-top: 1px solid #ddd; }
+.image-item { padding: 6px 8px; cursor: pointer; border-radius: 4px; }
+.image-item.active { background: #e8f0fe; }
+.box-row { display: flex; align-items: center; gap: 6px; padding: 2px 0; }
+.box-color { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+label { display:inline-flex; align-items:center; gap:4px; }
+
+#footer { height: 28px; line-height: 28px; padding: 0 10px; border-top: 1px solid #ddd; background: #fafafa; color: #555; font-size: 12px; text-align: center; }

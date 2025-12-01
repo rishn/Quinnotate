@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Quinnotate</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="topbar">
+    <div id="brand">
+      <img id="logo" src="assets/quinnotate.png" alt="Quinnotate" />
+      <div id="appTitle">Quinnotate</div>
+    </div>
+    <button id="openImageBtn">Open Image</button>
+    <button id="openFolderBtn">Open Folder</button>
+    <label>Train % <input type="number" id="trainPct" min="0" max="100" value="80"></label>
+    <label>Val % <input type="number" id="valPct" min="0" max="100" value="10"></label>
+    <label>Test % <input type="number" id="testPct" min="0" max="100" value="10"></label>
+    <button id="exportBtn">Export Dataset</button>
+    <span id="status"></span>
+  </div>
+  <div id="main">
+    <div id="sidebar">
+      <div id="imageList"></div>
+      <div id="labelPanel">
+        <h3>Labels</h3>
+        <div id="labels"></div>
+        <input id="newLabelName" placeholder="Add class name">
+        <button id="addLabelBtn">Add Label</button>
+      </div>
+    </div>
+    <div id="canvasPane">
+      <div id="canvasWrap">
+        <img id="img" alt="" />
+        <canvas id="overlay"></canvas>
+      </div>
+      <div id="boxPanel">
+        <h3>Boxes</h3>
+        <div id="boxes"></div>
+      </div>
+    </div>
+  </div>
+  <div id="footer">Quinnotate by Educify™ An EduTech Enterprise 2025</div>
+  <script src="renderer.js"></script>
+</body>
+</html>

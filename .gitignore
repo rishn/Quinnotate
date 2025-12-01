@@ -1,0 +1,23 @@
+# Node/Electron
+node_modules/
+dist/
+.cache/
+.DS_Store
+Thumbs.db
+
+# Electron builder caches
+%LOCALAPPDATA%/electron-builder/
+**/electron-builder/**
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Env and local config
+.env
+.env.*
+
+# VS Code
+.vscode/
